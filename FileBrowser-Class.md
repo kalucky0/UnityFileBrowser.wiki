@@ -73,7 +73,7 @@ Returns
 
 &nbsp;
 
-### `SaveFileBrowser(string title, string directory, string defaultName, string[] extensions)`
+### `SaveFileBrowser(string title = "", string directory = "", string defaultName = "", string[] extensions = null)`
 
 Opens a file browser dialog to select a destination for saving a file.
 
