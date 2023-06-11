@@ -2,29 +2,14 @@ The `FileBrowser` class provides methods for opening file browsers and selecting
 
 ## Methods
 
-### `OpenFileBrowser(string title, string directory, string[] extensions, bool multiple = false)`
+### `OpenFileBrowser(string title = "", string directory = "", string[] extensions = null, bool multiple = false)`
 
 Opens a file browser dialog to select one or more files.
 
 Parameters
-* `title` (string): The title of the file browser dialog.
-* `directory` (string): The directory to open the file browser in.
-* `extensions` (string[]): An array of file extensions that can be selected.
-* `multiple` (bool, optional): Specifies whether multiple files can be selected. Defaults to false.
-
-Returns
-* `string[]`: An array of paths to the selected files.
-
-&nbsp;
-
-### `OpenFileBrowser(string title, string directory, string extension, bool multiple = false)`
-
-Opens a file browser dialog to select one or more files with a specific extension.
-
-Parameters
-* `title` (string): The title of the file browser dialog.
-* `directory` (string): The directory to open the file browser in.
-* `extension` (string): The extension of the files that can be selected.
+* `title` (string, optional): The title of the file browser dialog.
+* `directory` (string, optional): The directory to open the file browser in.
+* `extensions` (string[], optional): An array of file extensions that can be selected.
 * `multiple` (bool, optional): Specifies whether multiple files can be selected. Defaults to false.
 
 Returns
@@ -59,13 +44,13 @@ Returns
 
 &nbsp;
 
-### `OpenFolderBrowser(string title, string directory, bool multiple = false)`
+### `OpenFolderBrowser(string title = "", string directory = "", bool multiple = false)`
 
 Opens a folder browser dialog to select one or more folders.
 
 Parameters
-* `title` (string): The title of the folder browser dialog.
-* `directory` (string): The directory to open the folder browser in.
+* `title` (string, optional): The title of the folder browser dialog.
+* `directory` (string, optional): The directory to open the folder browser in.
 * `multiple` (bool, optional): Specifies whether multiple folders can be selected. Defaults to false.
 
 Returns
