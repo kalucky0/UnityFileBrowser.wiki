@@ -78,10 +78,10 @@ Returns
 Opens a file browser dialog to select a destination for saving a file.
 
 Parameters
-* `title` (string): The title of the file browser dialog.
-* `directory` (string): The directory to open the file browser in.
-* `defaultName` (string): The default name of the file to save.
-* `extensions` (string[]): An array of file extensions that the file can be saved with.
+* `title` (string, optional): The title of the file browser dialog.
+* `directory` (string, optional): The directory to open the file browser in.
+* `defaultName` (string, optional): The default name of the file to save.
+* `extensions` (string[], optional): An array of file extensions that the file can be saved with.
 
 Returns
 * `string`: The path to where the file should be saved.
