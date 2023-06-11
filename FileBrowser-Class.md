@@ -1,5 +1,3 @@
-# FileBrowser Class
-
 The `FileBrowser` class provides methods for opening file browsers and selecting files or folders. It uses platform-specific native libraries to interact with the operating system's file browser.
 
 ## Methods
